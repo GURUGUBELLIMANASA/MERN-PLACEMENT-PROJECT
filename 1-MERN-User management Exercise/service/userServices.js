@@ -11,7 +11,7 @@ const getAllUsersService = async () => {
 
 const getUserByIdService = async (id) => {
     return await User.findById(id);
-};
+}
 
 const updateUserService = async (id, data) => {
     return await User.findByIdAndUpdate(id, data, {
