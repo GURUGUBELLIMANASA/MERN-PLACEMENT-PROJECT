@@ -1,0 +1,15 @@
+<<<<<<< HEAD
+
+node_modules/
+.env
+.env.*
+!.env.example
+=======
+node_modules/
+**/node_modules/
+.env
+.env.*
+!.env.example
+dist/
+build/
+>>>>>>> d399d3d0fbda56b2c7965df60a2d50588352fb64
