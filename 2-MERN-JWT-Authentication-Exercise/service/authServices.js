@@ -1,5 +1,5 @@
 
-const User = require("../model/userSchema");
+const User = require("../2-MERN-JWT-Authentication-Exercise/model/userSchema");
 
 // Register a new user
 const registerUser = async (userData) => {

@@ -2,7 +2,7 @@
 const {
   registerUser,
   loginUser,
-} = require("../service/authServices");
+} = require("../../service/authServices");
 
 const generateToken = require("../utils/generateToken");
 
